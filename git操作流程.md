@@ -8,6 +8,8 @@
  * 分支會記錄檔些檔案異動的狀況
  * 不要害怕犯錯頂多回到上一個commit狀態，本地也有異動後的結果
 
+***
+
 1.  bitbucket同步develop和master
 1.  vim .git/config(修改origin和master分別對應的路徑)
 1.  git pull origin develop(開發環境)
@@ -19,4 +21,4 @@
 1.  git merge develop(從develop分支出來的在併回去)
 1.  git push origin newDemainBranch(依照之前config設定把新分支推回去)
 
-[git一些错误的解决方法](ㄒhttp://halolk.blog.51cto.com/6916369/1304701)
+[git一些错误的解决方法](http://halolk.blog.51cto.com/6916369/1304701)
