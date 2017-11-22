@@ -8,3 +8,5 @@
 1.  git commit -m "新需求修改"
 1.  git merge develop(從develop分支出來的在併回去)
 1.  git push origin newDemainBranch(依照之前config設定把新分支推回去)
+
+[git一些错误的解决方法](ㄒhttp://halolk.blog.51cto.com/6916369/1304701)
