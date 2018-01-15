@@ -8,4 +8,4 @@
     >> switch判斷常數
     >> 走到default代表出現非預期的錯誤了
 # 總結就是，斷言是判定程式中的某個執行點必然是某個狀態
-# https://openhome.cc/Gossip/JavaGossip-V1/Assertion.htm
+##### https://openhome.cc/Gossip/JavaGossip-V1/Assertion.htm
