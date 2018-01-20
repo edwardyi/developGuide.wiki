@@ -1,4 +1,4 @@
-
+```php
 // 架樁(打樁)
 // whateverYouImagine:name the method
 $stub = $this->getMockBuilder('SomeClassNeededToTest')
@@ -11,3 +11,5 @@ $stub->expects($this->any())
      
 // 測試
 $this->assertEquals('someFakeValueToReturn', $stub->fakeFunctionNameToTesting()); 
+
+```
