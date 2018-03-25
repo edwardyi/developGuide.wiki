@@ -30,5 +30,4 @@
     >> 3. 溝通
 ### 不用減號是因為一個單字
     >> camelCase:一個模組
-
-[https://www.youtube.com/watch?v=DX5PUZd3oPw](寫出一手好 CSS 命名，讓同事對您刮目相看)
+[寫出一手好 CSS 命名，讓同事對您刮目相看](https://www.youtube.com/watch?v=DX5PUZd3oPw)
