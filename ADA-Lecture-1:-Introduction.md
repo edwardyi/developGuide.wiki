@@ -9,6 +9,9 @@
     * computation model的規則會影響解決問題的難度
 * hardness
     * 問題的防禦力
+    * upper bound(防禦力)越低越好 => best case
+    * lower bound(攻擊力)越高越好 => worse case
+    * 兩個match再一起就是optimal algorithm
 * 如何定義解決一個問題
     * 用反證法證明一個問題是有正確的解法(可以正確的解決問題)
     * 用不同的情境驗證同一個解法可以得到同樣的結果
