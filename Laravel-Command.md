@@ -13,6 +13,7 @@
  php artisan make:controller IndexController
  php artisan make:controller UserController --resource
  php artisan route:list
+ php artisan migrate
 ```
 
 ## Notice
@@ -22,7 +23,19 @@
     * alias name for changing back to home page
 2. use resource to create default CRUD method
     * no need to create additional view blade files
+3. laravel 5.4 support emoji for MySQL 5.7.7
+    * every time start the app
+    * Providers\AppServiceProvider.php
+    * config\app.php
+
 ```php
 Route::get('/', 'IndexController@home')->name('home');
 Route::resource('user', 'UserController');
+```
+
+```laravel
+public function boot()
+{
+    Schema::defaultStringLength(191);
+}
 ```
