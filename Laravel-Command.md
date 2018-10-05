@@ -19,7 +19,7 @@
 ```bash
    * php artisan make:migration UserTestTable
    * php artisan make:seeder UserTestSeeder
-   * php artisan make:model MessageBoard
+   * php artisan make:model UserTestSeeder
    * php artisan migrate:refresh --model=UserTestSeeder --seed
 ```
 
