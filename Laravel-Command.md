@@ -21,6 +21,7 @@
 * php artisan make:policy PostPolicy: to avoid not authorize user to delete
 * using @can('delete', $user) to toggle delete button 
 * @csrf @method('PUT'): fake update method using put instead
+* [Method Field](https://laravel.tw/docs/5.2/helpers#method-method-field)
 
 ## Helpers
 
