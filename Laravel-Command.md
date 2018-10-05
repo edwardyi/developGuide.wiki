@@ -2,6 +2,7 @@
 
 * [Laragon](https://laragon.org/)
 * [Sublime Bootstrap Snippets](https://packagecontrol.io/packages/Bootstrap%204%20Snippets)
+* [composer require fzaninotto/faker](https://github.com/fzaninotto/Faker#installation)
 
 ## Lang
 
