@@ -3,6 +3,17 @@
 * [Laragon](https://laragon.org/)
 * [Sublime Bootstrap Snippets](https://packagecontrol.io/packages/Bootstrap%204%20Snippets)
 
+## Lang
+
+* [Laravel Lang](https://github.com/caouecs/Laravel-lang)
+* composer require caouecs/laravel-lang:~3.0
+
+## Services
+
+* Auth
+    * attempt(): to login and register session data. Verify email and unencrypted password
+    * logout()
+
 ## Helpers
 
 * [Laravel Ide Helper](https://github.com/barryvdh/laravel-ide-helper)
