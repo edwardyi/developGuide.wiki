@@ -52,7 +52,7 @@
 ## Using Policy
 
 * create policy
-    * php artisan make:policy -model:user UserPolicy
+    * php artisan make:policy --model=user UserPolicy
 *  AuthServiceProvider add Policy 
     * 'App\User' => UserPolicy::class,
     * remember to add namespace before using this policy
