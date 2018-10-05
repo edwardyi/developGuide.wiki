@@ -19,7 +19,7 @@
 *  @csrf @method('DELETE'): filter request
 * [csrf](https://laravel.com/docs/5.7/csrf)
 * php artisan make:policy PostPolicy: to avoid not authorize user to delete
-* using @can('delete', $user) to display delete button 
+* using @can('delete', $user) to toggle delete button 
 
 ## Helpers
 
