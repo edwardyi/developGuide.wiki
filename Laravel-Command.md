@@ -17,8 +17,10 @@
 ## Migration
 
 ```bash
- * php artisan make:migration UserTestTable
-
+   * php artisan make:migration UserTestTable
+   * php artisan make:seeder UserTestSeeder
+   * php artisan make:model MessageBoard
+   * php artisan migrate:refresh --model=UserTestSeeder --seed
 ```
 
 ## FORM CRUD
