@@ -14,12 +14,13 @@
     * attempt(): to login and register session data. Verify email and unencrypted password
     * logout()
 
-## FORM CURD
+## FORM CRUD
 
-*  @csrf @method('DELETE'): filter request
+* @csrf @method('DELETE'): filter request
 * [csrf](https://laravel.com/docs/5.7/csrf)
 * php artisan make:policy PostPolicy: to avoid not authorize user to delete
 * using @can('delete', $user) to toggle delete button 
+* @csrf @method('PUT'): fake update method using put instead
 
 ## Helpers
 
