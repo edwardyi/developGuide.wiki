@@ -14,6 +14,13 @@
     * attempt(): to login and register session data. Verify email and unencrypted password
     * logout()
 
+## Migration
+
+```bash
+ * php artisan make:migration UserTestTable
+
+```
+
 ## FORM CRUD
 
 * @csrf @method('DELETE'): filter request
