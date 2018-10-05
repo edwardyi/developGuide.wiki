@@ -19,6 +19,7 @@
 *  @csrf @method('DELETE'): filter request
 * [csrf](https://laravel.com/docs/5.7/csrf)
 * php artisan make:policy PostPolicy: to avoid not authorize user to delete
+* using @can('delete', $user) to display delete button 
 
 ## Helpers
 
@@ -31,7 +32,7 @@
  php artisan make:controller UserController --resource
  php artisan route:list
  php artisan migrate
- php artisan make:policy --model=user UserPolicy
+ php artisan make:policy --model=User UserPolicy
 ```
 ### create factory data
 
