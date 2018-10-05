@@ -26,6 +26,22 @@
  php artisan route:list
  php artisan migrate
 ```
+### create factory data
+
+```bash
+// manually added records
+ php artisan tinker
+ factory(App\User::class, 20)->create();
+```
+
+```
+// execute by db:seed
+ php artisan make:seeder UsersSeeder
+// rewrite the DatabaseSeeder.php run method by using factory
+// factory(App\User::class, 20)->create();
+ php artisan db:seed
+ php artisan migrate:refresh --seed
+```
 
 ## Notice
 
