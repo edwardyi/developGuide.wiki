@@ -31,7 +31,7 @@
  php artisan make:controller UserController --resource
  php artisan route:list
  php artisan migrate
- php artisan make:policy -model:user UserPolicy
+ php artisan make:policy --model=user UserPolicy
 ```
 ### create factory data
 
