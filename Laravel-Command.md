@@ -14,6 +14,12 @@
     * attempt(): to login and register session data. Verify email and unencrypted password
     * logout()
 
+## FORM CURD
+
+*  @csrf @method('DELETE'): filter request
+* [csrf](https://laravel.com/docs/5.7/csrf)
+* php artisan make:policy PostPolicy: to avoid not authorize user to delete
+
 ## Helpers
 
 * [Laravel Ide Helper](https://github.com/barryvdh/laravel-ide-helper)
@@ -25,6 +31,7 @@
  php artisan make:controller UserController --resource
  php artisan route:list
  php artisan migrate
+ php artisan make:policy -model:user UserPolicy
 ```
 ### create factory data
 
@@ -33,8 +40,7 @@
  php artisan tinker
  factory(App\User::class, 20)->create();
 ```
-
-```
+```bash
 // execute by db:seed
  php artisan make:seeder UsersSeeder
 // rewrite the DatabaseSeeder.php run method by using factory
@@ -42,6 +48,16 @@
  php artisan db:seed
  php artisan migrate:refresh --seed
 ```
+
+## Using Policy
+
+* create policy
+    * php artisan make:policy -model:user UserPolicy
+*  AuthServiceProvider add Policy 
+    * 'App\User' => UserPolicy::class,
+    * remember to add namespace before using this policy
+* authorize controller destroy method to execute delete method
+    * $this->authorize('delete', $user);
 
 ## Notice
 
