@@ -51,6 +51,7 @@
 
 ```bash
  php artisan key:generate
+ php artisan make:mail RegMail
 ```
 * env.php
     * MAIL_DRIVER=smtp
