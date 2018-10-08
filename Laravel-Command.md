@@ -47,8 +47,11 @@
  php artisan make:policy --model=User UserPolicy
 ```
 
-## Create App Key
+## Create App Key & Smtp Setting
 
+```bash
+ php artisan key:generate
+```
 * env.php
     * MAIL_DRIVER=smtp
     * MAIL_HOST=smtp.gmail.com
@@ -56,10 +59,6 @@
     * MAIL_USERNAME=your@gmail.com
     * MAIL_PASSWORD=yourgmailpassword
     * MAIL_ENCRYPTION=tls
-
-```bash
- php artisan key:generate
-```
 
 ### create factory data
 
