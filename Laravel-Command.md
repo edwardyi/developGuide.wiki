@@ -46,6 +46,21 @@
  php artisan migrate
  php artisan make:policy --model=User UserPolicy
 ```
+
+## Create App Key
+
+* env.php
+    * MAIL_DRIVER=smtp
+    * MAIL_HOST=smtp.gmail.com
+    * MAIL_PORT=587
+    * MAIL_USERNAME=your@gmail.com
+    * MAIL_PASSWORD=yourgmailpassword
+    * MAIL_ENCRYPTION=tls
+
+```bash
+ php artisan key:generate
+```
+
 ### create factory data
 
 ```bash
