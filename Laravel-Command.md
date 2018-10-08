@@ -49,6 +49,8 @@
 
 ## Create App Key & Smtp Setting
 
+[smtp gmail setting](https://support.google.com/mail/answer/7126229?hl=zh-Hant)
+
 ```bash
  php artisan key:generate
  php artisan make:mail RegMail
